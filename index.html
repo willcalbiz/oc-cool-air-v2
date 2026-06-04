@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OC Cool Air — 24/7 HVAC Service | Orange County CA</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: { sans: ['Inter','system-ui','sans-serif'] },
+      colors: { brand: { blue:'#1e3a5f', dark:'#0f172a', orange:'#f97316' } }
+    }
+  }
+}
+</script>
+<style>
+@keyframes chatIn{to{opacity:1;transform:translateY(0)}}
+.chat-msg{opacity:0;transform:translateY(10px);animation:chatIn .4s forwards}
+.chat-msg:nth-child(1){animation-delay:.3s}
+.chat-msg:nth-child(2){animation-delay:1.2s}
+.chat-msg:nth-child(3){animation-delay:2.4s}
+.chat-msg:nth-child(4){animation-delay:3.4s}
+.chat-msg:nth-child(5){animation-delay:4.6s}
+.fade-in{opacity:0;transform:translateY(20px);transition:.6s ease}
+.fade-in.visible{opacity:1;transform:translateY(0)}
+html{scroll-behavior:smooth}
+</style>
+</head>
+<body class="font-sans text-brand-dark antialiased">
+
+<!-- NAV -->
+<nav class="fixed top-0 inset-x-0 z-50 bg-white/90 backdrop-blur border-b border-slate-200">
+  <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+    <div class="text-xl font-extrabold text-brand-blue">OC <span class="text-brand-orange">Cool Air</span></div>
+    <div class="hidden md:flex gap-8 text-sm font-medium text-slate-500">
+      <a href="#services" class="hover:text-brand-orange transition">Services</a>
+      <a href="#ai-demo" class="hover:text-brand-orange transition">AI Demo</a>
+      <a href="#reviews" class="hover:text-brand-orange transition">Reviews</a>
+      <a href="#contact" class="hover:text-brand-orange transition">Contact</a>
+    </div>
+    <a href="tel:7145550123" class="bg-brand-orange hover:bg-orange-600 text-white px-5 py-2 rounded-lg font-semibold text-sm transition">&#9742; (714) 555-0123</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="relative pt-36 pb-28 px-6 text-center text-white overflow-hidden bg-gradient-to-br from-brand-blue to-[#0f2744]">
+  <div class="max-w-3xl mx-auto">
+    <span class="inline-block bg-brand-orange/20 text-brand-orange border border-brand-orange/30 px-4 py-1.5 rounded-full text-xs font-semibold mb-5">&#9889; 24/7 Emergency Service Available</span>
+    <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-tight mb-4">Your Comfort Is Our <span class="text-brand-orange">Priority</span></h1>
+    <p class="text-lg text-white/80 max-w-xl mx-auto mb-8">Licensed HVAC experts serving Orange County for 15+ years. AC repair, heating, installation — fast, affordable, guaranteed.</p>
+    <div class="flex gap-4 justify-center flex-wrap">
+      <a href="tel:7145550123" class="bg-brand-orange hover:bg-orange-600 text-white px-8 py-3.5 rounded-xl font-bold inline-flex items-center gap-2 transition hover:-translate-y-0.5">&#9742; Call Now — Free Estimate</a>
+      <a href="#ai-demo" class="bg-white/10 hover:bg-white/20 border border-white/20 text-white px-8 py-3.5 rounded-xl font-semibold transition">See AI Demo &#8594;</a>
+    </div>
+  </div>
+  <div class="absolute inset-x-0 bottom-0 h-20 bg-gradient-to-b from-transparent to-slate-50"></div>
+</section>
+
+<!-- STATS -->
+<div class="bg-brand-blue text-white py-14 px-6">
+  <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+    <div><div class="text-4xl font-extrabold text-brand-orange">15+</div><div class="text-sm text-white/70 mt-1">Years in Business</div></div>
+    <div><div class="text-4xl font-extrabold text-brand-orange">4.8&#9733;</div><div class="text-sm text-white/70 mt-1">Google Rating</div></div>
+    <div><div class="text-4xl font-extrabold text-brand-orange">2,400+</div><div class="text-sm text-white/70 mt-1">Jobs Completed</div></div>
+    <div><div class="text-4xl font-extrabold text-brand-orange">24/7</div><div class="text-sm text-white/70 mt-1">Emergency Service</div></div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section id="services" class="fade-in py-20 px-6 bg-slate-50">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-brand-orange text-xs font-bold uppercase tracking-widest mb-2">What We Do</div>
+    <h2 class="text-3xl md:text-4xl font-extrabold text-brand-blue mb-3">Our Services</h2>
+    <p class="text-slate-500 text-lg max-w-xl">From emergency repairs to full system installations — we keep Orange County comfortable year-round.</p>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-10">
+      <div class="group bg-white border border-slate-200 rounded-2xl p-8 transition hover:-translate-y-1 hover:shadow-xl hover:border-brand-orange">
+        <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-brand-blue to-[#2d5a8e] flex items-center justify-center text-2xl mb-4">&#10052;</div>
+        <h3 class="text-lg font-bold mb-2">AC Repair</h3>
+        <p class="text-sm text-slate-500 leading-relaxed">Same-day AC repair for all makes and models. We diagnose fast and fix it right the first time.</p>
+      </div>
+      <div class="group bg-white border border-slate-200 rounded-2xl p-8 transition hover:-translate-y-1 hover:shadow-xl hover:border-brand-orange">
+        <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-brand-blue to-[#2d5a8e] flex items-center justify-center text-2xl mb-4">&#128293;</div>
+        <h3 class="text-lg font-bold mb-2">Heating</h3>
+        <p class="text-sm text-slate-500 leading-relaxed">Furnace repair, heat pump service, and heating system maintenance to keep you warm all winter.</p>
+      </div>
+      <div class="group bg-white border border-slate-200 rounded-2xl p-8 transition hover:-translate-y-1 hover:shadow-xl hover:border-brand-orange">
+        <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-brand-blue to-[#2d5a8e] flex items-center justify-center text-2xl mb-4">&#9881;</div>
+        <h3 class="text-lg font-bold mb-2">Installation</h3>
+        <p class="text-sm text-slate-500 leading-relaxed">New HVAC system installation with top brands. Free in-home estimate and financing available.</p>
+      </div>
+      <div class="group bg-white border border-slate-200 rounded-2xl p-8 transition hover:-translate-y-1 hover:shadow-xl hover:border-brand-orange">
+        <div class="w-14 h-14 rounded-xl bg-gradient-to-br from-brand-blue to-[#2d5a8e] flex items-center justify-center text-2xl mb-4">&#128736;</div>
+        <h3 class="text-lg font-bold mb-2">Maintenance</h3>
+        <p class="text-sm text-slate-500 leading-relaxed">Annual tune-ups that prevent breakdowns and extend your system's life. Plans starting at $99/year.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AI DEMO -->
+<section id="ai-demo" class="fade-in py-20 px-6 bg-white">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-brand-orange text-xs font-bold uppercase tracking-widest mb-2">&#129302; AI-Powered</div>
+    <h2 class="text-3xl md:text-4xl font-extrabold text-brand-blue mb-3">Never Miss a Customer Call</h2>
+    <p class="text-slate-500 text-lg max-w-xl">Our AI assistant answers every call 24/7 — even at 2am. Watch how it works:</p>
+    <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-lg mt-10 max-w-2xl">
+      <div id="chatWindow" class="bg-slate-50 rounded-2xl p-6 min-h-[300px] space-y-4">
+        <div class="chat-msg flex gap-3"><div class="w-9 h-9 rounded-full bg-slate-200 flex items-center justify-center text-base shrink-0">&#128100;</div><div class="bg-white border border-slate-200 px-4 py-3 rounded-xl text-sm max-w-sm">Hi, my AC stopped working and it's 95 degrees. Can someone come today?</div></div>
+        <div class="chat-msg flex flex-row-reverse gap-3"><div class="w-9 h-9 rounded-full bg-brand-blue text-white flex items-center justify-center text-base shrink-0">&#129302;</div><div class="bg-brand-blue text-white px-4 py-3 rounded-xl text-sm max-w-sm">I'm so sorry to hear that! We have a technician available today between 2-4pm. Would that work for you? We offer same-day emergency service with no extra charge.</div></div>
+        <div class="chat-msg flex gap-3"><div class="w-9 h-9 rounded-full bg-slate-200 flex items-center justify-center text-base shrink-0">&#128100;</div><div class="bg-white border border-slate-200 px-4 py-3 rounded-xl text-sm max-w-sm">Yes, 2-4pm works. What's the cost?</div></div>
+        <div class="chat-msg flex flex-row-reverse gap-3"><div class="w-9 h-9 rounded-full bg-brand-blue text-white flex items-center justify-center text-base shrink-0">&#129302;</div><div class="bg-brand-blue text-white px-4 py-3 rounded-xl text-sm max-w-sm">Our diagnostic fee is $49, which gets waived if you proceed with the repair. I'll book you for today 2-4pm. Can I get your name and address?</div></div>
+        <div class="chat-msg flex gap-3"><div class="w-9 h-9 rounded-full bg-slate-200 flex items-center justify-center text-base shrink-0">&#128100;</div><div class="bg-white border border-slate-200 px-4 py-3 rounded-xl text-sm max-w-sm">John, 456 Oak Street, Irvine.</div></div>
+      </div>
+      <div class="grid sm:grid-cols-2 gap-3 mt-6">
+        <div class="flex items-center gap-2 text-sm"><span class="text-brand-orange text-lg">&#9989;</span> 24/7 auto-answering</div>
+        <div class="flex items-center gap-2 text-sm"><span class="text-brand-orange text-lg">&#9989;</span> Books appointments instantly</div>
+        <div class="flex items-center gap-2 text-sm"><span class="text-brand-orange text-lg">&#9989;</span> Answers pricing questions</div>
+        <div class="flex items-center gap-2 text-sm"><span class="text-brand-orange text-lg">&#9989;</span> Sends text confirmations</div>
+        <div class="flex items-center gap-2 text-sm"><span class="text-brand-orange text-lg">&#9989;</span> Transfers urgent calls to you</div>
+        <div class="flex items-center gap-2 text-sm"><span class="text-brand-orange text-lg">&#9989;</span> English &amp; Korean support</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="fade-in py-20 px-6 bg-slate-50">
+  <div class="max-w-md mx-auto text-center">
+    <div class="text-brand-orange text-xs font-bold uppercase tracking-widest mb-2">Simple Pricing</div>
+    <h2 class="text-3xl md:text-4xl font-extrabold text-brand-blue mb-6">AI Answering Service</h2>
+    <div class="bg-white border border-slate-200 rounded-3xl p-10 shadow-lg">
+      <div class="text-5xl font-extrabold text-brand-blue">$199<span class="text-lg font-medium text-slate-400">/mo</span></div>
+      <p class="text-slate-500 mt-2 mb-6">Never miss another lead — flat monthly rate, cancel anytime.</p>
+      <ul class="text-left space-y-2 text-sm text-slate-600 mb-8">
+        <li>&#9989; Unlimited 24/7 call answering</li>
+        <li>&#9989; Instant appointment booking</li>
+        <li>&#9989; Bilingual English &amp; Korean</li>
+        <li>&#9989; Text &amp; email confirmations</li>
+      </ul>
+      <a href="tel:7145550123" class="block bg-brand-orange hover:bg-orange-600 text-white py-3.5 rounded-xl font-bold transition">Get Started</a>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="fade-in py-20 px-6 bg-white">
+  <div class="max-w-6xl mx-auto">
+    <div class="text-brand-orange text-xs font-bold uppercase tracking-widest mb-2">Customer Love</div>
+    <h2 class="text-3xl md:text-4xl font-extrabold text-brand-blue mb-3">What Our Customers Say</h2>
+    <div class="grid md:grid-cols-3 gap-6 mt-10">
+      <div class="bg-white border border-slate-200 rounded-2xl p-7">
+        <div class="text-amber-400 text-lg mb-3">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="text-sm text-slate-500 italic leading-relaxed mb-4">"AC died on a Saturday night. Called at 9pm and someone actually answered! Tech came Sunday morning and fixed it in an hour. Lifesaver."</p>
+        <div class="text-sm font-semibold">Mike T.</div>
+        <div class="text-xs text-slate-400">Google Review</div>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-2xl p-7">
+        <div class="text-amber-400 text-lg mb-3">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="text-sm text-slate-500 italic leading-relaxed mb-4">"Best HVAC company in OC. Fair pricing, professional technicians, and they always answer the phone. Highly recommend."</p>
+        <div class="text-sm font-semibold">Sarah K.</div>
+        <div class="text-xs text-slate-400">Yelp Review</div>
+      </div>
+      <div class="bg-white border border-slate-200 rounded-2xl p-7">
+        <div class="text-amber-400 text-lg mb-3">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="text-sm text-slate-500 italic leading-relaxed mb-4">"New AC installation — they gave me 3 options at different price points, no pressure. System has been running perfectly for 2 years."</p>
+        <div class="text-sm font-semibold">David L.</div>
+        <div class="text-xs text-slate-400">Google Review</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="contact" class="py-20 px-6 text-center text-white bg-gradient-to-br from-brand-orange to-orange-600">
+  <h2 class="text-3xl md:text-5xl font-extrabold mb-3">Ready to Stay Comfortable?</h2>
+  <p class="text-lg opacity-90 mb-8">Free estimates. Same-day service. No hidden fees.</p>
+  <a href="tel:7145550123" class="bg-white text-brand-orange px-10 py-4 rounded-xl font-bold inline-block transition hover:-translate-y-0.5 hover:shadow-xl">&#9742; Call (714) 555-0123</a>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-brand-dark text-white/60 py-10 px-6 text-center text-sm">
+  <p><strong class="text-white">OC Cool Air</strong> &nbsp;|&nbsp; 12345 Harbor Blvd, Garden Grove, CA 92840</p>
+  <p class="mt-2">Licensed &amp; Insured &nbsp;|&nbsp; CSLB #1234567 &nbsp;|&nbsp; Serving all of Orange County</p>
+  <p class="mt-3">&copy; 2026 OC Cool Air. Powered by <a href="#" class="text-brand-orange">AI Solutions by Josh</a></p>
+</footer>
+
+<script>
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible') });
+}, {threshold:.15});
+document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+
+const chatObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if(e.isIntersecting) {
+      e.target.querySelectorAll('.chat-msg').forEach(m => {
+        m.style.animation = 'none';
+        m.offsetHeight;
+        m.style.animation = '';
+      });
+    }
+  });
+}, {threshold:.3});
+chatObs.observe(document.getElementById('chatWindow'));
+</script>
+</body>
+</html>
